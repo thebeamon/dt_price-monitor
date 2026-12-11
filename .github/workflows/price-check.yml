@@ -1,0 +1,20 @@
+name: price-check
+
+on:
+  workflow_dispatch:
+  # schedule:
+  #   - cron: "*/5 * * * *"
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Run price check
+        env:
+          DT_TOKEN: ${{ secrets.DT_TOKEN }}
+          DT_GOODS_ID: ${{ secrets.DT_GOODS_ID }}
+        run: python probe_ci.py
