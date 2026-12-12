@@ -1,6 +1,7 @@
 {
   "last_price": 116.68,
-  "error_notified": false,
+  "error_notified": true,
   "goods_name": "深圳丨Unmove悠动运动中心丨【单人】健身月卡",
-  "updated_at": "2026-12-11 09:22:45"
+  "updated_at": "2026-12-11 09:22:45",
+  "last_error": "接口返回异常(可能 token 失效): status=None code=9999 msg=登录失败,请重新登录!"
 }
